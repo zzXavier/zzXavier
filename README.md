@@ -1,3 +1,7 @@
+## GitHub Contributions
+
+![GitHub Contributions](https://ghchart.rshah.org/zzXavier)
+
 # Hi, I'm Xavier Zhang 👋
 
 I'm an undergraduate student at **Beijing Normal-Hong Kong Baptist University (BNBU)**, with research interests in **Computer Vision and Generative Models**.
