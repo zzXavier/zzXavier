@@ -16,4 +16,4 @@ Unzip the download and run `python reproduce.py` to check the reported averages 
 
 Xinpeng Zhu†, **Zhixiong Zhang†**, Wentao Cheng · † Equal contribution
 
-I implemented an early scoring head and ran the ScanNet and HPatches evaluations. [Paper](https://arxiv.org/abs/2611.37076)
+[Paper](https://arxiv.org/abs/2611.37076)
