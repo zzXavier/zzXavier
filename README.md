@@ -1,53 +1,19 @@
-# Hi, I'm Xavier Zhang 👋
+# Zhixiong (Xavier) Zhang
 
-I'm an undergraduate student at **Beijing Normal-Hong Kong Baptist University (BNBU)**, with research interests in **Computer Vision and Generative Models**.
+I’m a computer science undergraduate at BNBU. I work with [Wentao Cheng](https://wtchengcv.github.io/) on one-step image editing.
 
-My current research focuses on **one-step image editing**.
+[Homepage](https://zzxavier.github.io/) · [Research notes](https://zzxavier.github.io/notes/) · [CV](https://zzxavier.github.io/cv/)
 
-## 🔬 Research Interests
+### One-step image editing
 
-- Computer Vision
-- Generative Models
-- Image Generation & Editing
+Does an editor preserve the background better simply because it makes a smaller change? I compared updates of equal length in latent space. On both SD-Turbo and SwiftBrush v2, drift correction gave lower background LPIPS, while rescaling alone gave higher PSNR.
 
-## 📝 Research
+[Read the study](https://zzxavier.github.io/research/image-editing/) · [Inspect the Python script](https://github.com/zzXavier/zzxavier.github.io/blob/master/files/analysis/reproduce.py) · [Download the summaries and script](https://zzxavier.github.io/files/analysis/editing.zip)
 
-### MFilter: Pair-Conditioned Keypoint Matchability for Lightweight Sparse Matching
+Unzip the download and run `python reproduce.py` to check the reported averages from the task summaries. No model weights are needed.
 
-**Co-first Author** · ACCV 2026 · Accepted
+### [MFilter](https://zzxavier.github.io/publication/mfilter-accv-2026/) · ACCV 2026
 
-Xinpeng Zhu†, Zhixiong Zhang†, Wentao Cheng — †equal contribution
+Xinpeng Zhu†, **Zhixiong Zhang†**, Wentao Cheng · † Equal contribution
 
-A lightweight approach to keypoint matchability for sparse feature matching.
-
-`Computer Vision` · `Feature Matching` · `Efficient Models`
-
-### One-Step Image Editing — Ongoing
-
-My current research focuses on one-step image editing.
-
-`Generative Models` · `Image Editing`
-
-## 🚀 Selected Projects
-
-### [Research Reproduction Template](https://github.com/zzXavier/research-reproduction-template)
-
-A structured workflow for paper reproduction: research questions and hypotheses, dataset versioning, evaluation protocols fixed before experiments, and reproducible handoff between collaborators.
-
-### [Efficient Codex Execution](https://github.com/zzXavier/efficient-codex-execution)
-
-A lightweight Agent Skill for making coding agents more concise, decisive, and execution-oriented.
-
-### [PokeBattle Insight](https://github.com/zzXavier/PokeBattle)
-
-A full-stack Pokémon analytics platform built with FastAPI, React, and machine-learning–based battle analysis.
-
-## 🎓 Education
-
-**Beijing Normal-Hong Kong Baptist University (BNBU)**
-B.S. in Computer Science and Technology, 2024–2028
-
-## 📫 Contact
-
-- Homepage & publications: https://zzxavier.github.io
-- GitHub: [@zzXavier](https://github.com/zzXavier)
+I implemented an early scoring head and ran the ScanNet and HPatches evaluations. [Paper](https://arxiv.org/abs/2611.37076)
